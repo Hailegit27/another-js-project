@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Project</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="javascript/function.js"></script>
+</head>
+<body onload="setImg()">
+    <header>
+        <h1>MY FAVOURITE ANIMAL</h1>
+    </header>
+    <main>
+        <div class="note">
+            <p>Ấn vào nút Tab để chọn các ảnh</p>
+        </div>
+        <div id="animal">
+            <p id="text">Di chuột vào hình ảnh phía dưới để hiển thị thông tin</p>
+  
+        </div>
+        <div class="animals">
+            <img src="images/capybara.jpg" alt="Capybara" onmouseover="hoverImg(this)" onmouseout="outImg()" onfocus="hoverImg(this)" onblur="outImg()">
+            <img src="images/Elephant.jpg" alt="Elephant" onmouseover="hoverImg(this)" onmouseout="outImg()" onfocus="hoverImg(this)" onblur="outImg()">
+            <img src="images/kangaroo.jpg" alt="Kangaroo" onmouseover="hoverImg(this)" onmouseout="outImg()" onfocus="hoverImg(this)" onblur="outImg()">
+            <img src="images/Koala.jpg" alt="Koala" onmouseover="hoverImg(this)" onmouseout="outImg()" onfocus="hoverImg(this)" onblur="outImg()">
+            <img src="images/monkey.jpg" alt="Monkey" onmouseover="hoverImg(this)" onmouseout="outImg()" onfocus="hoverImg(this)" onblur="outImg()">
+            <img src="images/panda.jpg" alt="Panda" onmouseover="hoverImg(this)" onmouseout="outImg()" onfocus="hoverImg(this)" onblur="outImg()">
+        </div>
+    </main>
+</body>
+</html>
